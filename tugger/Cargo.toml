@@ -24,9 +24,9 @@ log = "0.4.22"
 plist = "1.7.0"
 simple-file-manifest = "0.11.0"
 starlark = "0.3.2"
-tar = "0.4.43"
+tar = "0.4.46"
 tempfile = "3.13.0"
-time = "0.3.36"
+time = "0.3.47"
 walkdir = "2.5.0"
 
 [dependencies.python-packaging]
