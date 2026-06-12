@@ -51,7 +51,7 @@ path = "../python-oxidized-importer"
 default-features = false
 
 [dependencies.pyo3]
-version = "0.18.3"
+version = "0.29.0"
 default-features = false
 features = ["macros"]
 
